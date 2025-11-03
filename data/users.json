@@ -1,0 +1,22 @@
+{
+    "Bitan": {
+        "password": "hifijo4774",
+        "role": "admin"
+    },
+    "Romi": {
+        "password": "hifijo",
+        "role": "user"
+    },
+    "Bitan2": {
+        "password": "hifijo",
+        "role": "user"
+    },
+    "Bitan4": {
+        "password": "hifijo",
+        "role": "admin"
+    },
+    "Bitan5": {
+        "password": "hifijo",
+        "role": "admin"
+    }
+}
